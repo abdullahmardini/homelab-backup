@@ -1,0 +1,4 @@
+/homelab-backup
+/bin/
+*.test
+*.out
