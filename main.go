@@ -12,6 +12,7 @@ import (
 	"os/signal"
 	"syscall"
 	"time"
+	_ "time/tzdata" // lets TZ=America/... work in the minimal restic image
 
 	"github.com/abdullahmardini/homelab-backup/internal/backup"
 	"github.com/abdullahmardini/homelab-backup/internal/web"
